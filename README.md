@@ -313,4 +313,4 @@ bun test --test-name-pattern "should not drop"
 
 ## License
 
-See [LICENSE](LICENSE).
+Code from upstream stays under MIT. DF-wu's contributions to this fork use [MITNC-1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) (MIT + No Capture), a source-available license that allows commercial use but excludes AI companies that meet its "Excluded Party" conditions. See [LICENSE](LICENSE) for the scope and both texts.
